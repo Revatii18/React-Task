@@ -1,0 +1,147 @@
+/* Pink Theme - Employee Directory */
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    padding: 24px;
+    background: #fff0f6;
+    color: #4a152b;
+  }
+  
+  .emp-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border: 2px solid #fbcfe8;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(219, 39, 119, 0.08);
+  }
+  
+  .emp-container h1 {
+    margin: 0 0 6px;
+    color: #be185d;
+  }
+  
+  .emp-container > p {
+    margin: 0 0 14px;
+    color: #9d174d;
+  }
+  
+  .emp-stats {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  
+  .emp-stats span {
+    padding: 6px 12px;
+    background: #fce7f3;
+    border: 1px solid #f9a8d4;
+    border-radius: 999px;
+    color: #9d174d;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .emp-form,
+  .emp-controls,
+  .emp-edit {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+  }
+  
+  .emp-form {
+    padding: 14px;
+    background: #fdf2f8;
+    border: 1px solid #f9a8d4;
+    border-radius: 10px;
+  }
+  
+  .emp-container input,
+  .emp-container select {
+    padding: 8px 10px;
+    border: 1px solid #f472b6;
+    border-radius: 8px;
+    background: #fff;
+    color: #4a152b;
+    font-size: 14px;
+  }
+  
+  .emp-container button {
+    padding: 8px 12px;
+    border: 1px solid #ec4899;
+    border-radius: 8px;
+    background: #ec4899;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .emp-container button:hover {
+    background: #db2777;
+  }
+  
+  .emp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  
+  .emp-card {
+    background: #fdf2f8;
+    border: 1px solid #f9a8d4;
+    border-radius: 12px;
+    padding: 14px;
+  }
+  
+  .emp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .emp-header h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #831843;
+  }
+  
+  .badge {
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .badge.active {
+    background: #fbcfe8;
+    color: #9d174d;
+  }
+  
+  .badge.inactive {
+    background: #ffe4e6;
+    color: #881337;
+  }
+  
+  .emp-card p {
+    margin: 4px 0;
+    font-size: 14px;
+  }
+  
+  .emp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }

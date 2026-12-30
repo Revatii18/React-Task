@@ -1,0 +1,98 @@
+/* Pink Theme - To-Do List */
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    padding: 24px;
+    background: #fff0f6;
+    color: #4a152b;
+  }
+  
+  .todo-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border: 2px solid #fbcfe8;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(219, 39, 119, 0.08);
+  }
+  
+  .todo-container h1 {
+    margin: 0 0 12px;
+    color: #be185d;
+  }
+  
+  .todo-stats {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  
+  .todo-stats span {
+    padding: 6px 12px;
+    background: #fce7f3;
+    border: 1px solid #f9a8d4;
+    border-radius: 999px;
+    color: #9d174d;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .todo-form,
+  .todo-filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  
+  .todo-container input[type="text"] {
+    padding: 8px 10px;
+    border: 1px solid #f472b6;
+    border-radius: 8px;
+    background: #fff;
+    color: #4a152b;
+    font-size: 14px;
+  }
+  
+  .todo-container button {
+    padding: 8px 12px;
+    border: 1px solid #ec4899;
+    border-radius: 8px;
+    background: #ec4899;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .todo-container button:hover {
+    background: #db2777;
+  }
+  
+  .todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .todo-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 10px 12px;
+    background: #fdf2f8;
+    border: 1px solid #f9a8d4;
+    border-radius: 10px;
+  }
+  
+  .done-text {
+    text-decoration: line-through;
+    color: #9d174d;
+  }
